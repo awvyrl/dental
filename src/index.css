@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 16% 81%;
+    --foreground: 24 10% 21%;
+    --card: 30 14% 86%;
+    --card-foreground: 24 10% 21%;
+    --popover: 30 14% 86%;
+    --popover-foreground: 24 10% 21%;
+    --primary: 24 10% 21%;
+    --primary-foreground: 40 20% 95%;
+    --secondary: 30 14% 86%;
+    --secondary-foreground: 24 10% 21%;
+    --muted: 30 10% 75%;
+    --muted-foreground: 24 8% 50%;
+    --accent: 44 89% 57%;
+    --accent-foreground: 24 10% 21%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 30 10% 72%;
+    --input: 30 10% 72%;
+    --ring: 44 89% 57%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+  body {
+    @apply bg-[#D6CCC3] text-[#3A3530] antialiased;
+    font-family: 'DM Sans', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Playfair Display', serif;
+  }
+  .font-body {
+    font-family: 'DM Sans', sans-serif;
+  }
+  .text-primary-bg {
+    color: #D6CCC3;
+  }
+  .text-secondary-bg {
+    color: #E3DCD5;
+  }
+  .text-accent {
+    color: #F4C430;
+  }
+  .text-text-primary {
+    color: #F5F5F0;
+  }
+  .text-text-secondary {
+    color: #3A3530;
+  }
+  .text-text-muted {
+    color: #8A7E74;
+  }
+  .bg-primary-custom {
+    background-color: #D6CCC3;
+  }
+  .bg-secondary-custom {
+    background-color: #E3DCD5;
+  }
+  .bg-accent {
+    background-color: #F4C430;
+  }
+  .bg-footer {
+    background-color: #2C2723;
+  }
+  .label-style {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    line-height: 1.4;
+  }
+}
+
+/* Lenis smooth scroll */
+html.lenis, html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #D6CCC3;
+}
+::-webkit-scrollbar-thumb {
+  background: #8A7E74;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6B5F55;
+}
